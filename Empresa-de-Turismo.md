@@ -24,7 +24,7 @@ E-commerce con Mercado Pago
 Integración de la plataforma de Mercado Pago para realizar compras.
 
 
-7. Soporte y Contacto
+Soporte y Contacto
 Información para contactar al equipo de desarrollo:
 
 Correo electrónico: [correo@empresa.com](mailto:correo@empresa.com)
@@ -33,6 +33,6 @@ WhatsApp:
 Redes sociales: [Facebook](https://facebook.com/empresa) | [Twitter](https://twitter.com/empresa)
 
 
-9. Historial de Cambios
+Historial de Cambios
 Registros de cambios y actualizaciones importantes.
 
